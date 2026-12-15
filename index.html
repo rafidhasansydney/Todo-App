@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dayleaf • To-do list</title>
+<link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="icons.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><button data-action="menu" aria-label="Open navigation" data-icon="menu"></button>Dayleaf</header>
+<div id="shade" data-action="close"></div>
+<aside>
+<div class="brand"><img src="logo.svg" alt="" width="36">Dayleaf</div>
+<label class="search"><span data-icon="search"></span><input id="search" type="search" placeholder="Search tasks" aria-label="Search all tasks"><kbd>/</kbd></label>
+<nav id="views"></nav>
+<div class="label">My lists<button data-action="newList" aria-label="Create list" data-icon="plus"></button></div>
+<nav id="lists"></nav>
+<button class="settings" data-action="settings"><span data-icon="settings"></span>Settings</button>
+</aside>
+<main>
+<section id="hero"></section>
+<div class="toolbar">
+<h2 id="heading"></h2>
+<label class="sort"><span data-icon="arrow-down-wide-narrow"></span><span id="order">Sort</span>
+<select aria-label="Sort tasks" id="sort"><option value="">Default</option><option>Due date</option><option>Important</option><option>Title</option><option>Newest</option></select></label>
+<button class="primary" data-action="add"><span data-icon="plus"></span>Add task</button>
+</div>
+<div id="tasks"></div>
+</main>
+<dialog><form id="editor"></form></dialog>
+<div role="status" id="toast" hidden></div>
+</body>
+</html>
