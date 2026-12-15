@@ -1,5 +1,7 @@
 # Dayleaf
 
+**Live demo** · [https://dayleaf-rafid.vercel.app/](https://dayleaf-rafid.vercel.app/)
+
 Dayleaf is a personal to-do app built with HTML, CSS and vanilla JavaScript. The Today view brings together tasks due today and unfinished tasks from earlier dates.
 
 ![Dayleaf on desktop](screenshots/desktop.png)
